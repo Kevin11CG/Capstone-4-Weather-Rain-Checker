@@ -1,0 +1,13 @@
+<%- include( "./partials/header.ejs" ) %>
+
+<h1>Will it Rain Tomorrow?</h1>
+<form method="POST" action="/">
+    <label for="city">Enter City:</label>
+    <input type="text" id="city" name="city" required>
+    <button type="submit">Check</button>
+</form>
+<% if (result) { %>
+    <div class="result"><%= result %></div>
+<% } %>
+    
+<%- include( "./partials/footer.ejs" ) %>
