@@ -16,6 +16,7 @@ A simple Node.js Express web app using EJS templating that checks if it will rai
 ├── package.json          # Node.js dependencies and scripts
 ├── .env                  # Environment variables (not included in repo)
 ├── public/
+│   ├── images/           # Any images used in the app
 │   └── styles/
 │       └── main.css      # Custom styles
 └── views/
