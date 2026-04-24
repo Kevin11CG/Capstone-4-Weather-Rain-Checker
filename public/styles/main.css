@@ -1,22 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+}
 body {
     font-family: Arial, sans-serif;
-    margin: 40px;
+    background-image: url("../images/clouds.png");
 }
 
-form {
-    margin-bottom: 20px;
+.container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-input {
+.input-container {
+    background-color: #f7faff;
+    border: 1px solid black;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.input-container h1 {
+    color: #f7faff;
+    background-color: #4da1c5;
+    border-radius: 8px 8px 0 0;
+    padding: 20px;
+}
+
+.input-container form {
+    margin: 20px auto;
+}
+
+.input-container input {
     padding: 8px;
     margin-right: 10px;
 }
 
-button {
+.input-container button {
+    color: #f7faff;
+    background-color: #4da1c5;
+    border: none;
+    border-radius: 2px;
     padding: 8px 16px;
+
 }
 
 .result {
-    margin-top: 20px;
+    margin: 20px auto;
     font-size: 18px;
 }
